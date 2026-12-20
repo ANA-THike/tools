@@ -1,5 +1,5 @@
 #!/bin/bash
-read -p "Enter the ip address" ip
+read -p "Enter the ip address: " ip
 read -p "Enter the port number: " port
 
 # Create the shell.txt file with the PowerShell command
